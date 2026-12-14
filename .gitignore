@@ -1,5 +1,7 @@
 /node_modules
 /vendor
 /public/build
+/worker/generated-views.js
+/.wrangler
 /storage/*.json
 .env
